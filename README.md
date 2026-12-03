@@ -1,18 +1,17 @@
-# アセットノート / Asset Notebook VPM
+# BOOTHアセットプレイリスト / BOOTH Asset Playlist
 
-VPM distribution for Asset Notebook by HoriCraft, formerly HoriCraft Asset Catalog.
+新しいUnityプロジェクトに、マイリストからいつものアセットをまとめてインポートできるUnityエディター拡張です。旧商品名は「アセットノート」です。
 
-This repository distributes compiled packages, public metadata and documentation. Product source, unlock keys, buyer-only files, databases, purchased assets and private records must never be committed here.
+- [VCC / ALCOMでの導入手順](https://horicraft.github.io/booth-asset-playlist-vpm/)
+- [BOOTH商品ページ](https://horicraft.booth.pm/items/9051348)
+- [正式版1.3.0の利用規約](https://horicraft.github.io/booth-asset-playlist-vpm/terms/1.3.0.html)（[テキスト版](https://horicraft.github.io/booth-asset-playlist-vpm/terms/1.3.0.txt)）
 
-- Main website: https://horicraft.github.io/asset-notebook-vpm/
-- Canonical VCC / ALCOM feed: https://horicraft.github.io/asset-catalog-vpm/index.json
-- Version 1.3.0 terms: https://horicraft.github.io/asset-notebook-vpm/terms/1.3.0.html
-- Version 1.3.0 terms (TXT): https://horicraft.github.io/asset-notebook-vpm/terms/1.3.0.txt
+公開中の正式版は1.3.0です。VCC / ALCOMの商品一覧では「アセットノート / Asset Notebook」を選び、Unityでは `HoriCraft → Asset Notebook` から開いてください。機能の利用には購入者用の解除キーが必要です。
 
-The stable version is 1.3.0. Open it in Unity from `HoriCraft > Asset Notebook`. Stable versions do not require enabling prerelease display. Package functions require a purchaser activation key. Package availability does not announce BOOTH sales opening.
+## Existing installations
 
-Listing ID remains `com.horicraft.asset-catalog.vpm` and package ID remains `com.horicraft.booth-library-unity`. Existing users do not need to re-register the repository. Historical candidate.3/.4/.5/.6 ZIPs and version objects remain unchanged. Historical packages retain their own metadata and license terms.
+BOOTH Asset Playlist was previously called Asset Notebook and, before that, HoriCraft Asset Catalog. All three distribution sites use the [same VPM feed](https://horicraft.github.io/asset-catalog-vpm/index.json). Existing users can update from their registered repository.
 
-The new and compatibility sites distribute the same site snapshot. The old canonical feed and historical download URLs remain active. Do not rename or remove the compatibility repository, or rely on Pages redirects. No cross-repository secrets are required.
+The listing ID is `com.horicraft.asset-catalog.vpm` and the package ID is `com.horicraft.booth-library-unity`. Each released package keeps its original metadata, download URL and license terms.
 
-Validation: [TESTING.md](TESTING.md). The versioned public terms text is byte-identical to the corresponding package's LICENSE.md; its HTML renders that same text.
+This repository contains public distribution files. [Maintenance and validation](TESTING.md)
