@@ -155,6 +155,21 @@
           "vpmDependencies": {},
           "url": "https://horicraft.github.io/asset-catalog-vpm/packages/com.horicraft.booth-library-unity-1.3.2-beta.1.zip",
           "zipSHA256": "2310ccf5d6202bc18cef2df710434ecb67a911a16b1d44318a70c589d79d7243"
+        },
+        "1.3.2": {
+          "name": "com.horicraft.booth-library-unity",
+          "displayName": "BOOTHアセットプレイリスト / BOOTH Asset Playlist",
+          "version": "1.3.2",
+          "unity": "2022.3",
+          "license": "SEE LICENSE.md",
+          "description": "A paid, offline-activated unofficial Unity Editor extension by HoriCraft that connects to BOOTH Library Manager to browse products and link imported assets.",
+          "author": {
+            "name": "HoriCraft",
+            "email": "h.sorevolu@gmail.com"
+          },
+          "vpmDependencies": {},
+          "url": "https://horicraft.github.io/asset-catalog-vpm/packages/com.horicraft.booth-library-unity-1.3.2.zip",
+          "zipSHA256": "a47efbcdebb4e0df7e6ed48309ff1be68531c2c0d758bf923cc58e3e3e50d6c1"
         }
       }
     }
