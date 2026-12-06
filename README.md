@@ -5,9 +5,9 @@
 
 - [VCC / ALCOMでの導入手順](https://horicraft.github.io/booth-asset-playlist-vpm/)
 - [BOOTH商品ページ](https://horicraft.booth.pm/items/9051348)
-- [正式版1.3.3の利用規約](https://horicraft.github.io/booth-asset-playlist-vpm/terms/1.3.3.html)（[テキスト版](https://horicraft.github.io/booth-asset-playlist-vpm/terms/1.3.3.txt)）
+- [正式版1.3.4の利用規約](https://horicraft.github.io/booth-asset-playlist-vpm/terms/1.3.4.html)（[テキスト版](https://horicraft.github.io/booth-asset-playlist-vpm/terms/1.3.4.txt)）
 
-公開中の正式版は1.3.3です。VCC / ALCOMの商品一覧では「BOOTHアセットプレイリスト / BOOTH Asset Playlist」を選び、Unityでは `HoriCraft → BOOTH Asset Playlist` から開いてください。機能の利用には購入者用の解除キーが必要です。
+公開中の正式版は1.3.4です。VCC / ALCOMの商品一覧では「BOOTHアセットプレイリスト / BOOTH Asset Playlist」を選び、Unityでは `HoriCraft → BOOTH Asset Playlist` から開いてください。機能の利用には購入者用の解除キーが必要です。
 
 ## Existing installations
 
